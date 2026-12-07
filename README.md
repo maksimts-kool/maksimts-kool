@@ -20,7 +20,7 @@ from the interface to the backend to the deployment.
 | 📌 [**IPTV Info Channel**](https://github.com/maksimts-kool/iptv-info-channel) | Personal HLS channels with EPG and a React admin panel | JavaScript · React · FFmpeg |
 | 📌 [**KidTime**](https://github.com/maksimts-kool/KidTime) | Self-hosted Windows screen-time and app control with a web panel | C# · ASP.NET Core · Next.js |
 | [SCR Virtual Shift Generator](https://github.com/maksimts-kool/scrshift2) | Realistic driving shifts from live Stepford County Railway data | React · TypeScript · Vite |
-| [weekend-radio](https://github.com/maksimts-kool/weekend-radio) |  | Python · TypeScript · CSS |
+| [SBA Helper Bots](https://github.com/maksimts-kool/sbaHelper) | Telegram bots for media downloads and uMap route alerts | Python · Telegram · Docker |
 <!-- PROJECTS:END -->
 
 <details>
