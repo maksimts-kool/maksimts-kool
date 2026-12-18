@@ -45,7 +45,7 @@ from the interface to the backend to the deployment.
 
 | Hoidla | Sisu | Keel |
 |---|---|---|
-| [cors-testimine](https://github.com/maksimts-kool/cors-testimine) |  | JavaScript · HTML |
+| [cors-testimine](https://github.com/maksimts-kool/cors-testimine) | CORS-i testimise näidisprojekt | JavaScript · HTML |
 | [jwt-harjutus](https://github.com/maksimts-kool/jwt-harjutus) |  | TypeScript · CSS · JavaScript |
 | [jwt-token-test](https://github.com/maksimts-kool/jwt-token-test) | JWT-põhise autentimise testimine Flaskis | Python |
 | [Programmeerimine](https://github.com/maksimts-kool/Programmeerimine) | Programmeerimise alused | C# · HTML · CSS |
