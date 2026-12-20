@@ -6,5 +6,6 @@
   "FunktsioonideUurimine": "Funktsioonide uurimise veebirakendus C#-is ja TypeScriptis",
   "prokat-hub": "Prokati hubi projektid",
   "jwt-token-test": "JWT-põhise autentimise testimine Flaskis",
-  "cors-testimine": "CORS-i testimise näidisprojekt"
+  "cors-testimine": "CORS-i testimise näidisprojekt",
+  "weekend-radio": "Self-hosted Russian internet radio with automated playlists and AI voiceovers"
 }
