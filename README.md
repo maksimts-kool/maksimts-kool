@@ -32,23 +32,27 @@ from the interface to the backend to the deployment.
 |---|---|---|
 | 📌 [KeelteKoolV2](https://github.com/maksimts-kool/KeelteKoolV2) | Interactive language learning platform with Discord integration and progress tracking | C# · HTML · CSS |
 | 📌 [prokat-hub](https://github.com/maksimts-kool/prokat-hub) | Prokati hubi projektid | TypeScript · C# · CSS |
-| [games-api](https://github.com/maksimts-kool/games-api) | REST API for games (Hajusrakenduste alused, Backend) | JavaScript |
-| [FunktsioonideUurimine](https://github.com/maksimts-kool/FunktsioonideUurimine) | Funktsioonide uurimise veebirakendus C#-is ja TypeScriptis | C# · TypeScript · CSS |
-| [sugupuuRakendusXML](https://github.com/maksimts-kool/sugupuuRakendusXML) | Family tree application with XML data, web UI and C# backend | HTML · XSLT · C# |
 | [Veebirakendused](https://github.com/maksimts-kool/Veebirakendused) | Veebiarenduse ülesanded | HTML · PHP · CSS |
 <!-- SCHOOL:END -->
 
 <!-- ARCHIVED:START -->
 <details>
-<summary>🗄️ Arhiveeritud (13)</summary>
+<summary>🗄️ Arhiveeritud (20)</summary>
 <br />
 
 | Hoidla | Sisu | Keel |
 |---|---|---|
 | [cors-testimine](https://github.com/maksimts-kool/cors-testimine) | CORS-i testimise näidisprojekt | JavaScript · HTML |
 | [jwt-harjutus](https://github.com/maksimts-kool/jwt-harjutus) |  | TypeScript · CSS · JavaScript |
+| [games-api](https://github.com/maksimts-kool/games-api) | REST API for games (Hajusrakenduste alused, Backend) | JavaScript |
 | [jwt-token-test](https://github.com/maksimts-kool/jwt-token-test) | JWT-põhise autentimise testimine Flaskis | Python |
+| [FunktsioonideUurimine](https://github.com/maksimts-kool/FunktsioonideUurimine) | Funktsioonide uurimise veebirakendus C#-is ja TypeScriptis | C# · TypeScript · CSS |
+| [sugupuuRakendusXML](https://github.com/maksimts-kool/sugupuuRakendusXML) | Family tree application with XML data, web UI and C# backend | HTML · XSLT · C# |
 | [Programmeerimine](https://github.com/maksimts-kool/Programmeerimine) | Programmeerimise alused | C# · HTML · CSS |
+| [litetracker](https://github.com/maksimts-kool/litetracker) | Hajusrakenduste sõnavara kontroll (HTML/JS, Tailwind CSS + daisyUI) | JavaScript · HTML |
+| [rest-api-hajus](https://github.com/maksimts-kool/rest-api-hajus) | REST API hajusrakenduste kursusel | JavaScript |
+| [prog2-orm](https://github.com/maksimts-kool/prog2-orm) | ORM-i ülesanded C#-is | C# · HTML · CSS |
+| [Mobiilirakendused](https://github.com/maksimts-kool/Mobiilirakendused) | Mobiilirakenduste õppetööd | C# |
 | [Apache-project](https://github.com/maksimts-kool/Apache-project) | PHP ja Apache veebirakendus | PHP · CSS · JavaScript |
 | [Võrgurakendused](https://github.com/maksimts-kool/Vorgurakendused) | Võrgurakenduste harjutused | Python |
 | [TA-Kalender](https://github.com/maksimts-kool/TA-Kalender) | MS Projecti juhend MkDocsi saidina | — |
